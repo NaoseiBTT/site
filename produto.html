@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Produto - Catálogo</title>
+    <link rel="stylesheet" href="css/produto.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html#meu-catalogo" class="nav-link">📂 Catálogo</a>
+        <a href="https://wa.me/5587988043612" target="_blank" rel="noopener noreferrer" class="nav-link">📞 Contato</a>
+    </header>
+
+    <div id="dynamic-back-button"></div>
+
+    <main class="product-detail-container">
+        
+        <div class="product-visual">
+            <div class="thumbnails" id="thumb-container">
+                <p>Variações:</p>
+            </div>
+            
+            <div class="main-image">
+                <img id="main-img" src="" alt="Imagem do Produto">
+                
+                <div class="options">
+                    <div class="option-group">
+                        <span>Tipo:</span>
+                        <button class="opt-btn opt-btn-tipo active">Poster</button>
+                        <button class="opt-btn opt-btn-tipo">Quadro</button>
+                    </div>
+                    <div class="option-group">
+                        <span>Tamanho:</span>
+                        <button class="opt-btn opt-btn-tamanho">21 x 21 Cm</button>
+                        <button class="opt-btn opt-btn-tamanho active">21 x 29,7 Cm</button>
+                        <button class="opt-btn opt-btn-tamanho">29,7 x 21 Cm</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-info-panel">
+            <h1 class="item-title" id="item-title">Carregando...</h1>
+            <span class="badge">DECORAÇÃO</span>
+            
+            <p class="variation-name">Variação: <strong id="var-name">Selecione</strong></p>
+            
+            <div class="price-section">
+                <span class="currency">R$</span>
+                <span class="value" id="product-price">0,00</span>
+            </div>
+
+            <div class="payment-methods">
+                <p>Meios de pagamentos</p>
+                <span>💠 Pix</span>
+            </div>
+
+            <hr>
+
+            <div class="product-description">
+                <p><strong>⚠️ O que você precisa saber sobre este produto:</strong></p>
+                <ul>
+                    <li>Frágil</li>
+                    <li>Manter longe de lugares quentes e úmidos</li>
+                    <li>Evitar peso em cima</li>
+                </ul>
+
+                <p class="features-title">Características</p>
+                <ul>
+                    <li id="medida-choice">Medidas: 21 x 29,7 Cm</li>
+                    <li>Base: Papel Cartão</li>
+                    <li>Imagem: Impressa</li>
+                    <li>Acabamento: Papel Adesivo Transparente</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="shipping-card">
+            <div class="info-row">
+                <span>🚚 <strong>Entrega</strong></span>
+                <p class="free-shipping">Frete grátis acima de R$ 30,00 ou se sua localização for próxima</p>
+                <p class="shipping-time">Comprando entre: <strong>8h - 15h</strong></p>
+                <p class="delivery-status">Entregua no mesmo dia</p>
+            </div>
+
+            <div class="info-row">
+                <span>📦 <strong>Estoque</strong></span>
+                <p>Disponível</p>
+                <p>Quantidade: <strong>+20 disponíveis</strong></p>
+            </div>
+
+            <div class="info-row">
+                <span>📍 <strong>Instruções</strong></span>
+                <p>Informe o endereço na hora da compra</p>
+            </div>
+
+            <button id="btn-solicitar" class="btn-solicitar">Solicitar</button>
+
+            <div class="extra-info">
+                <p>🔄 <strong>Devolução grátis:</strong> Você tem 7 dias a partir da data de recebimento.
+                <br><span class="obs">* Necessário apresentar justificativa</span>
+                </p>
+                <p>🛡️ <strong>Compra Garantida:</strong> Receba o produto ou devolvemos o seu dinheiro.</p>
+            </div>
+        </div>
+    </main>
+    
+    <script src="js/dados.js"></script>
+    <script src="js/produto.js"></script>
+
+</body>
+</html>

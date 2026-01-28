@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Arte Gamer - Protótipo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#meu-catalogo" class="nav-link">📂 Catálogo</a>
+        <a href="https://wa.me/5587988043612" target="_blank" rel="noopener noreferrer" class="nav-link">📞 Contato</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-img-container">
+            <img src="img/banners/banner1.png" alt="Destaque Resident Evil">
+        </div>
+        <div class="hero-text">
+            <h1>Arte Gamer e Nerds para Seu Espaço</h1>
+            <p>Coleção Atual</p>
+            <a href="#meu-catalogo" style="text-decoration: none;">
+                <button class="btn-obras">Ver Obras</button>
+            </a>
+        </div>
+    </section>
+
+    <div class="selection-bar">
+        <button onclick="filtrarCategoria('jogos')" class="btn-filtro active">JOGOS</button>
+        <button onclick="filtrarCategoria('animes')" class="btn-filtro">ANIMES</button>
+    </div>
+
+    <section id="meu-catalogo">
+        <div class="catalog-container" id="container-franquias">
+            </div>
+    </section>
+
+    <script src="js/config-home.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

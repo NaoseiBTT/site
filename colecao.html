@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleção - Resident Evil</title>
+    <link rel="stylesheet" href="css/style_colecao.css">
+    <style>
+        .voltar-link {
+            display: block;
+            margin: 20px 10%;
+            text-decoration: none;
+            color: #666;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .voltar-link:hover {
+            color: #000;
+            padding-left: 5px;
+        }
+        /* Garante que o título da coleção não fique colado no topo */
+        .hero {
+            padding: 20px 10%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html#meu-catalogo" class="nav-link">📂 Catálogo</a>
+        <a href="https://wa.me/5587988043612" target="_blank" rel="noopener noreferrer" class="nav-link">📞 Contato</a>
+    </header>
+
+    <a href="index.html" class="voltar-link">← Voltar para Home</a>
+
+    <section class="hero">
+    <div class="hero-text">
+        <h1 id="titulo-colecao">Coleção</h1>
+        <p id="descricao-colecao">Carregando artes...</p> 
+    </div>
+</section>
+
+    <section id="container-cards" class="catalog-container"></section>
+        
+    <script src="js/dados.js"></script>
+    <script src="js/colecao.js"></script>
+    <script src="js/sub-colecao.js"></script>
+    
+</body>
+</html>
